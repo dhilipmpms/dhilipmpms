@@ -1,5 +1,25 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=240&section=header&text=Dhilip%20MPMS&fontSize=42&fontAlignY=40&desc=Linux%20•%20FOSS%20•%20Django%20Developer&descAlignY=60&animation=fadeIn) 
 
+<div align="center">
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Happy+New+Year+2027!+%F0%9F%8E%89;New+Year%2C+New+Ideas%2C+New+Possibilities!;Keep+Building.+Keep+Creating.+Keep+Sharing." alt="Happy New Year 2027" />
+
+  <h3>✨ Wishing Everyone a Wonderful 2027! ✨</h3>
+
+  <p>
+    May this year bring new opportunities, meaningful contributions,
+    exciting projects, and endless possibilities.
+  </p>
+
+  <b>🚀 Here's to another year of Open Source, Innovation & Collaboration!</b>
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/2027-Make%20It%20Free%20and%20Open%20Source-00b894?style=for-the-badge&logo=github&logoColor=white" />
+
+</div>
+
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Linux+User+%F0%9F%90%A7;FOSS+Activist+%F0%9F%92%9A;Django+Back...">
 </p>
